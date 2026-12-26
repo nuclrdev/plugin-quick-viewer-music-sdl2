@@ -181,6 +181,7 @@
 									<directory>${project.build.outputDirectory}</directory>
 									<includes>
 										<include>plugin.json</include>
+										<include>icon.svg</include>
 										<include>LICENSE</include>
 										<include>README</include>
 									</includes>
